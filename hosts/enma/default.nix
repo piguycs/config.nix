@@ -105,6 +105,8 @@
     nh
     nvd
 
+    libtree
+
     keepassxc # weird thing with polkit rules file, so HM alone is not enough
   ];
 
