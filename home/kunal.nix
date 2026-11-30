@@ -31,6 +31,7 @@
 
     fish = {
       enable = true;
+      #generateCompletions = false;
     };
 
     direnv = {

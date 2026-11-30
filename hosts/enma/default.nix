@@ -91,7 +91,10 @@
     shell = pkgs.fish;
   };
 
-  programs.fish.enable = true;
+  programs.fish = {
+    enable = true;
+    #generateCompletions = false;
+  };
 
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
