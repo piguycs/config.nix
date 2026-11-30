@@ -20,6 +20,12 @@
       "browser.ml.chat.shortcuts" = false;
       "browser.ml.chat.menu" = false;
       "browser.ml.chat.page" = false;
+
+      # hide the "Inspect Accessibility Properties" option from the right click
+      # menu. This is clutter which starts showing up after you open the dev
+      # console for the first time. I would prefer to not have this option in
+      # such an easy to click spot, when I have never used it before.
+      "devtools.accessibility.enabled" = false;
     };
 
     policies = {
