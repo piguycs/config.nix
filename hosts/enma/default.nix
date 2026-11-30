@@ -12,6 +12,7 @@
     ../../modules/firefox.nix
     ../../modules/editor.nix
     ../../modules/gnome.nix
+    ../../modules/podman.nix
   ];
 
   networking.hostName = "enma";
@@ -106,6 +107,8 @@
     nvd
 
     libtree
+
+    docker-compose
 
     keepassxc # weird thing with polkit rules file, so HM alone is not enough
   ];
