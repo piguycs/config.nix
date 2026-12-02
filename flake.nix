@@ -13,11 +13,6 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-
-    mikuboot = {
-      url = "gitlab:evysgarden/mikuboot";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
   };
 
   outputs = inputs @ { nixpkgs, ... }: {
@@ -30,7 +25,7 @@
 
       enma = nixpkgs.lib.nixosSystem {
 	specialArgs = { inherit inputs; };
-        modules = [ ./hosts/enma inputs.mikuboot.nixosModules.default ];
+        modules = [ ./hosts/enma ];
       };
     };
   };

@@ -20,9 +20,7 @@
   boot = {
     plymouth = {
       enable = true;
-      #theme = "bgrt";
-      themePackages = [ pkgs.mikuboot ];
-      theme = "mikuboot";
+      theme = "bgrt";
     };
 
     consoleLogLevel = 3;
