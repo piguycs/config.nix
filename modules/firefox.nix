@@ -1,10 +1,12 @@
-{ ... } :
+{ pkgs, ... } :
 
 {
   # Install firefox.
   # TODO: search for the "minimal" config for firefox on my main PC and use that
   programs.firefox = {
     enable = true;
+
+    languagePacks = [ "en-GB" ];
 
     preferences = {
       # some stupid experiment
@@ -26,6 +28,12 @@
       # console for the first time. I would prefer to not have this option in
       # such an easy to click spot, when I have never used it before.
       "devtools.accessibility.enabled" = false;
+
+      # Real English everywhere
+      "intl.locale.requested" = "en-GB";
+      "intl.accept_languages" = "en-GB, en";
+      "spellchecker.dictionary_path" = "${pkgs.hunspellDicts.en_GB-ise}/share/hunspell";
+      "spellchecker.dictionary" = "en-GB";
     };
 
     policies = {
@@ -39,6 +47,8 @@
       OfferToSaveLogins = false;
       AutofillCreditCardEnabled = false;
       AutofillAddressEnabled = false;
+
+      RequestedLocales = [ "en-GB" ];
     };
   };
 }
