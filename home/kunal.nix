@@ -59,6 +59,8 @@
     nerd-fonts.iosevka
     # general tools which I use
     btop
+
+    telegram-desktop
   ];
 
   home.stateVersion = "26.05"; # DO NOT EVER MODIFY
