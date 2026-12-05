@@ -104,6 +104,7 @@
   environment.systemPackages = with pkgs; [
     git
     file
+    tmux
 
     # helpers for nix
     nh
