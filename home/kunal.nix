@@ -60,6 +60,8 @@
     # general tools which I use
     btop
 
+    claude-code
+
     telegram-desktop
   ];
 
