@@ -122,5 +122,7 @@
     gnome.useGhostty = true;
   };
 
+  nixpkgs.config.allowUnfree = true;
+
   system.stateVersion = "26.05"; # DO NOT EVER MODIFY
 }
