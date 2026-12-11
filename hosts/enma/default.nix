@@ -6,6 +6,8 @@
 
     ../../modules/home-manager.nix
 
+    ../../modules/niri.nix
+
     ../../modules/commonNew.nix
     ../../modules/timezone.nix
     ../../modules/networking.nix
