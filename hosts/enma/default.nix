@@ -15,6 +15,7 @@
     ../../modules/editor.nix
     ../../modules/gnome.nix
     ../../modules/podman.nix
+    ../../modules/games.nix
   ];
 
   networking.hostName = "enma";
@@ -123,8 +124,6 @@
     gnome.enable = true;
     gnome.useGhostty = true;
   };
-
-  programs.steam.enable = true;
 
   system.stateVersion = "26.05"; # DO NOT EVER MODIFY
 }
