@@ -124,5 +124,7 @@
     gnome.useGhostty = true;
   };
 
+  programs.steam.enable = true;
+
   system.stateVersion = "26.05"; # DO NOT EVER MODIFY
 }
