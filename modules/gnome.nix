@@ -22,7 +22,7 @@ in
       };
 
       environment = {
-        gnome.excludePackages = with pkgs; [ gnome-console ];
+        gnome.excludePackages = with pkgs; [ gnome-console epiphany gnome-contacts ];
         systemPackages = with pkgs; [ ghostty ];
       };
     })
