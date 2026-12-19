@@ -16,6 +16,7 @@
     ../../modules/gnome.nix
     ../../modules/podman.nix
     ../../modules/games.nix
+    ../../modules/mullvad.nix
   ];
 
   networking.hostName = "enma";
@@ -120,8 +121,6 @@
     keepassxc # weird thing with polkit rules file, so HM alone is not enough
 
     gimp
-
-    mullvad
   ];
 
   dots = {
