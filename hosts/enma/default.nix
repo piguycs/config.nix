@@ -121,6 +121,9 @@
     keepassxc # weird thing with polkit rules file, so HM alone is not enough
 
     gimp
+
+    fd
+    ripgrep
   ];
 
   dots = {
